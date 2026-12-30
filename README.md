@@ -26,5 +26,5 @@ Console H2 : http://localhost:8080/h2-console (JDBC URL `jdbc:h2:mem:cabinetMedi
 | POST | /api/consultations?rendezVousId=1 | Enregistrer une consultation |
 
 ## Tests
-![GET patients](captures/get-patients.png)
-![POST patient](captures/post-patient.png)
+![GET patients](captures/Liste_des_patients_GET.png)
+![POST patient](captures/Creer_patients_POST.png)
