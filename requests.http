@@ -1,0 +1,34 @@
+@base = http://localhost:8080/api
+
+### 1. Lister les patients
+GET {{base}}/patients
+
+### 2. Créer un patient
+POST {{base}}/patients
+Content-Type: application/json
+
+{"nom":"Youssef","dateNaissance":"2000-01-15","genre":"M","telephone":"0600000003"}
+
+### 3. Lister les médecins
+GET {{base}}/medecins
+
+### 4. Créer un médecin
+POST {{base}}/medecins
+Content-Type: application/json
+
+{"nom":"Dr. Salma","specialite":"Pédiatrie","email":"salma@cabinet.ma"}
+
+### 5. Créer un rendez-vous
+POST {{base}}/rendezvous?patientId=1&medecinId=1
+Content-Type: application/json
+
+{"dateRdv":"2027-01-10"}
+
+### 6. Lister les rendez-vous
+GET {{base}}/rendezvous
+
+### 7. Enregistrer une consultation
+POST {{base}}/consultations?rendezVousId=1
+Content-Type: application/json
+
+{"dateConsultation":"2027-01-10","rapport":"Tension normale"}
